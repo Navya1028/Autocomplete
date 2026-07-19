@@ -1,0 +1,9 @@
+# Build artifacts
+*.o
+autocomplete
+
+# OS/editor cruft
+.DS_Store
+*.swp
+.vscode/
+.idea/
